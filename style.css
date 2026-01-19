@@ -1,0 +1,125 @@
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CONTAINER UMUM */
+div {
+    background: #ffffff;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    animation: fadeUp 0.8s ease forwards;
+    opacity: 0;
+}
+
+/* JUDUL */
+h3 {
+    font-size: 28px;
+    color: #1e3a8a;
+    margin-bottom: 5px;
+}
+
+h6 {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+/* GAMBAR */
+img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+    max-width: 100%;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+/* LIST */
+ul {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th,
+table td {
+    padding: 12px;
+    text-align: center;
+}
+
+table th {
+    background: #1e40af;
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+table tr:hover {
+    background: #dbeafe;
+    transition: 0.3s;
+}
+
+/* FASILITAS & PRESTASI */
+td p {
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+/* ANIMASI */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    h3 {
+        font-size: 22px;
+    }
+
+    table,
+    tr,
+    td,
+    th {
+        font-size: 14px;
+    }
+}
